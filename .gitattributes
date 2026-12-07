@@ -1,0 +1,4 @@
+*.ts linguist-language=TypeScript
+*.md linguist-documentation
+docs/** linguist-documentation
+tests/** linguist-vendored

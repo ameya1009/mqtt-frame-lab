@@ -1,0 +1,23 @@
+{
+  "name": "mqtt-frame-lab",
+  "version": "1.0.0",
+  "description": "Clean-room Node.js TypeScript MQTT v3.1.1 / v5.0 binary packet codec, topic matcher, and telemetry rule evaluator",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "cli": "node src/cli.ts"
+  },
+  "keywords": [
+    "mqtt",
+    "mqtt-v5",
+    "mqtt-v311",
+    "binary-protocol",
+    "iot",
+    "telemetry",
+    "typescript"
+  ],
+  "license": "MIT"
+}
